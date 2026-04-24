@@ -1,0 +1,20 @@
+Color Names
+RGBA(0.3, 0.85, 1.0, 1.0) Charge
+RGBA(1.0, 0.1, 0.1, 1.0) BossPlatform
+RGBA(0.7, 0.25, 0.9, 1.0) Magnet
+RGBA(0.95, 0.2, 0.4, 1.0) BossCurse
+RGBA(0.85, 0.85, 0.85, 1.0) Moai
+RGBA(0.9, 0.4, 0.1, 1.0) Challenge
+RGBA(0.5, 0.25, 0.1, 1.0) Balance
+RGBA(0.9, 0.4, 0.1, 1.0) Greed
+RGBA(0.3, 0.3, 0.3, 1.0) SGCommon
+RGBA(0.95, 0.95, 0.95, 1.0) MWCommon
+RGBA(0.2, 0.4, 0.95, 1.0) Rare
+RGBA(0.9, 0.2, 0.85, 1.0) Epic
+RGBA(1.0, 1.0, 0.2, 1.0) Legendary
+RGBA(0.7, 0.5, 0.3, 1.0) Chest
+RGBA(1.0, 0.3, 0.9, 1.0) OpenChest
+RGBA(0.9, 0.7, 0.3, 1.0) SmallPot
+RGBA(1.0, 0.8, 0.35, 1.0) BigPot
+RGBA(0.3, 0.7, 0.9, 1.0) SmallSilver
+RGBA(0.35, 0.8, 1.0, 1.0) BigSilver
